@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Change BGC</title>
+    <style>
+        body {
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        body.black {
+            background-color: black;
+           
+        }
+
+        .btn {
+            background-color: skyblue;
+            border: none;
+            width: 200px;
+            height: 100px;
+            font-size: 20px;
+        }
+
+        .btn.black {
+            background-color: black;
+            border: 1px solid white;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <button class="btn">Click me to change the color </button>
+    <script src="./change_bgc.js"></script>
+</body>
+
+</html>
